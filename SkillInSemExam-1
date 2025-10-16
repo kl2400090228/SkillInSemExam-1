@@ -1,0 +1,17 @@
+git init
+git add .
+git commit -m "Initial commit"
+git checkout -b feature-login
+# modify app.js
+git add app.js
+git commit -m "Added login feature"
+git checkout main
+# modify style.css
+git add style.css
+git commit -m "Updated style"
+git merge feature-login
+# resolve conflicts if any
+git diff
+git reset --soft HEAD~1
+git checkout -- style.css
+git tag v1.0
